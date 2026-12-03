@@ -1,0 +1,23 @@
+{
+  "name": "landing-dinamicash-business",
+  "version": "1.0.0",
+  "description": "Dinamicash Business - Landing page for cross-border payments for companies",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arnold321/landing-dinamicash.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/arnold321/landing-dinamicash/issues"
+  },
+  "homepage": "https://github.com/arnold321/landing-dinamicash#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
